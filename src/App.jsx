@@ -19,10 +19,13 @@ function App() {
 ];
 
   return (
-    <div className="bg-[#2d0b0b] text-white min-h-screen">
+   <div className="bg-[#2d0b0b] text-white min-h-screen overflow-hidden relative">
 
+  <div className="fixed top-0 left-0 w-[500px] h-[500px] bg-yellow-500/10 blur-[180px] rounded-full"></div>
+
+  <div className="fixed bottom-0 right-0 w-[500px] h-[500px] bg-orange-500/10 blur-[180px] rounded-full"></div>
       {/* NAVBAR */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-[#2d0b0b]/90 backdrop-blur-md border-b border-yellow-500/20">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-[#2d0b0b]/70 shadow-[0_10px_40px_rgba(0,0,0,0.3)] backdrop-blur-md border-b border-yellow-500/20">
         <nav className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
 
           <div>
@@ -61,58 +64,98 @@ function App() {
       </header>
 
       {/* HERO */}
-      <section className="min-h-screen flex items-center pt-40 px-6">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <section className="min-h-screen flex items-center pt-32 pb-20 px-6">
+        <div>
+  <span className="border border-yellow-500 px-5 py-2 rounded-full text-yellow-300 bg-yellow-500/10">
+    🪔 Trusted By Devotees Across Hyderabad
+  </span>
 
-          <div>
-            <span className="border border-yellow-500 px-4 py-2 rounded-full text-yellow-300">
-              Premium Pooja Essentials
-            </span>
+  <h2 className="text-5xl md:text-7xl max-w-3xl font-bold leading-tight mt-8">
+    Sacred Items For
+    <span className="block bg-gradient-to-r from-yellow-300 to-yellow-500 bg-clip-text text-transparent">
+      Divine Rituals
+    </span>
+  </h2>
 
-            <h2 className="text-5xl md:text-7xl font-bold leading-tight mt-8">
-              Everything for Your
-              <span className="text-yellow-400 block">
-                Divine Rituals
-              </span>
-            </h2>
+  <p className="text-yellow-100 mt-8 text-xl leading-9 max-w-2xl">
+    Premium pooja samagri, idols, flowers,
+    diyas, kumkum and festival essentials
+    delivered to your doorstep with devotion.
+  </p>
 
-            <p className="text-yellow-100 mt-8 text-lg leading-8">
-              Premium pooja items, samagri, flowers,
-              idols, kumkum, diyas and festival
-              essentials delivered to your doorstep.
-            </p>
+  <div className="flex flex-wrap gap-5 mt-10">
 
-            <div className="flex flex-wrap gap-4 mt-8">
-              <a
-                href="#products"
-                className="bg-yellow-500 hover:bg-yellow-400 text-black px-8 py-4 rounded-full font-bold"
-              >
-                View Products
-              </a>
+    <a
+      href="#products"
+      className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:scale-105 transition text-black px-8 py-4 rounded-full font-bold shadow-xl"
+    >
+      Explore Products
+    </a>
 
-              <a
-                href="https://wa.me/919876543210"
-                target="_blank"
-                rel="noreferrer"
-                className="border border-yellow-500 hover:bg-yellow-500 hover:text-black px-8 py-4 rounded-full font-bold text-yellow-300"
-              >
-                WhatsApp Order
-              </a>
-            </div>
-          </div>
+    <a
+      href="https://wa.me/917396959547"
+      target="_blank"
+      rel="noreferrer"
+      className="border border-yellow-500 hover:bg-yellow-500 hover:text-black transition px-8 py-4 rounded-full font-bold text-yellow-300"
+    >
+      WhatsApp Order
+    </a>
 
-          <div className="relative">
-            <div className="absolute w-[400px] h-[400px] bg-yellow-500/20 blur-[140px] rounded-full"></div>
+  </div>
+</div>
+<div className="relative hidden md:flex justify-center">
 
-            <img
-              src="/pooja-hero.png"
-              alt="Temple"
-              className="relative z-10 rounded-[40px] shadow-2xl border border-yellow-500/20"
-            />
-          </div>
-        </div>
+  <div className="absolute w-[450px] h-[450px] bg-yellow-500/20 blur-[120px] rounded-full"></div>
+
+  <img
+    src="/pooja-hero.png"
+    alt="Temple"
+    className="relative z-10 w-[470px] rounded-[40px] border border-yellow-500/20 shadow-[0_0_60px_rgba(234,179,8,0.25)] hover:scale-105 transition duration-500"
+  />
+
+</div>
       </section>
+<section className="max-w-7xl mx-auto px-6 py-16">
+  <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
 
+    <div className="bg-[#3a1212]/80 border border-yellow-500/20 rounded-[30px] p-8 text-center backdrop-blur-sm">
+      <h3 className="text-4xl font-bold text-yellow-400">
+        5000+
+      </h3>
+      <p className="text-yellow-100 mt-2">
+        Happy Devotees
+      </p>
+    </div>
+
+    <div className="bg-[#3a1212]/80 border border-yellow-500/20 rounded-[30px] p-8 text-center backdrop-blur-sm">
+      <h3 className="text-4xl font-bold text-yellow-400">
+        100+
+      </h3>
+      <p className="text-yellow-100 mt-2">
+        Pooja Products
+      </p>
+    </div>
+
+    <div className="bg-[#3a1212]/80 border border-yellow-500/20 rounded-[30px] p-8 text-center backdrop-blur-sm">
+      <h3 className="text-4xl font-bold text-yellow-400">
+        24/7
+      </h3>
+      <p className="text-yellow-100 mt-2">
+        WhatsApp Orders
+      </p>
+    </div>
+
+    <div className="bg-[#3a1212]/80 border border-yellow-500/20 rounded-[30px] p-8 text-center backdrop-blur-sm">
+      <h3 className="text-4xl font-bold text-yellow-400">
+        100%
+      </h3>
+      <p className="text-yellow-100 mt-2">
+        Pure Samagri
+      </p>
+    </div>
+
+  </div>
+</section>
       {/* ABOUT */}
       <section
         id="about"
@@ -137,6 +180,7 @@ function App() {
             spiritual needs are fulfilled in one place.
           </p>
         </div>
+ 
       </section>
 
       {/* PRODUCTS */}
@@ -158,7 +202,7 @@ function App() {
           {products.map((product, index) => (
             <div
               key={index}
-              className="bg-[#3a1212] border border-yellow-500/20 rounded-[35px] overflow-hidden hover:border-yellow-400 transition hover:-translate-y-2"
+              className="bg-[#3a1212] border border-yellow-500/20 rounded-[35px] overflow-hidden hover:border-yellow-400 transition hover:-translate-y-4 hover:shadow-[0_0_40px_rgba(234,179,8,0.25)]"
             >
               <img
                 src={product.image}
@@ -339,7 +383,7 @@ function App() {
       href="https://wa.me/917396959547"
       target="_blank"
       rel="noreferrer"
-      className="inline-block mt-8 bg-[#2d0b0b] text-yellow-400 px-8 py-4 rounded-2xl font-bold hover:scale-105 transition"
+      className="inline-block mt-8 bg-[#2d0b0b] text-yellow-400 px-8 py-4 rounded-2xl font-bold hover:shadow-[0_0_30px_rgba(234,179,8,0.4)]"
     >
       Order on WhatsApp
     </a>
@@ -347,26 +391,59 @@ function App() {
 </section>
 
 {/* CONTACT */}
-<section
+<footer
   id="contact"
-  className="max-w-7xl mx-auto py-20 px-6 text-center border-t border-yellow-500/20"
+  className="border-t border-yellow-500/20 mt-24"
 >
-  <h2 className="text-4xl font-bold text-yellow-400">
-    Divine Pooja Store
-  </h2>
+  <div className="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-10">
 
-  <p className="text-yellow-100 mt-4">
-    Hyderabad, Telangana
-  </p>
+    <div>
+      <h2 className="text-3xl font-bold text-yellow-400">
+        🛕 Divine Pooja Store
+      </h2>
 
-  <p className="text-yellow-100 mt-2">
-    +91 98765 43210
-  </p>
+      <p className="text-yellow-100 mt-4 leading-7">
+        Premium pooja samagri, diyas,
+        idols, flowers and festival
+        essentials delivered with devotion.
+      </p>
+    </div>
 
-  <p className="text-yellow-100 mt-2">
-    divinepoojastore@gmail.com
-  </p>
-</section>
+    <div>
+      <h3 className="text-xl font-bold text-yellow-300 mb-4">
+        Quick Links
+      </h3>
+
+      <div className="flex flex-col gap-3 text-yellow-100">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div>
+      <h3 className="text-xl font-bold text-yellow-300 mb-4">
+        Contact
+      </h3>
+
+      <p className="text-yellow-100">
+        📍 Hyderabad, Telangana
+      </p>
+
+      <p className="text-yellow-100 mt-2">
+        📞 +91 7396959547
+      </p>
+
+      <p className="text-yellow-100 mt-2">
+        ✉ divinepoojastore@gmail.com
+      </p>
+    </div>
+  </div>
+
+  <div className="border-t border-yellow-500/10 text-center py-6 text-yellow-200">
+    © 2026 Divine Pooja Store. All Rights Reserved.
+  </div>
+</footer>
     </div>
   );
 }
